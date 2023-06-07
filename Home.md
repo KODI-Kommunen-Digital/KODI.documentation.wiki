@@ -12,7 +12,7 @@ When you send a request to the database in this system architecture, it first go
 
 ### BACKEND DEVELOPMENT
 #### NodeJs
-Node.js empowers to design of server-side apps with an event-driven, non-blocking I/O model that manages concurrent connections. It handles multiple requests simultaneously without obstructing other operations, making it suitable for scalable apps. Node.js simplifies development with JavaScript on the server side, a built-in package manager, and an extensive ecosystem of third-party libraries and frameworks. It's popular in web development, server-side scripting, API building, real-time apps, and microservices. Its multi-platform compatibility allows developers to write code once and run it on various operating systems.
+Node.js empowers to design of server-side apps with an event-driven, non-blocking I/O model that manages concurrent connections. It handles multiple requests simultaneously without obstructing other operations, making it suitable for scalable apps. Node.js simplifies development with JavaScript on the server side, a built-in package manager, and an extensive ecosystem of third-party libraries and frameworks. It's popular in web development, server-side scripting, API building, real-time apps, and microservices. Its multi-platform compatibility allows us to write code once and run it on various operating systems.
 
 #### Server-side scripting
 
@@ -29,9 +29,17 @@ Node.js empowers to design of server-side apps with an event-driven, non-blockin
 > <img width="613" alt="Heidi-Heimat Digital" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/3b5777bf-0fe0-4dbd-84b0-3c24b7d6d7ce">
 
 ### FRONTEND DEVELOPMENT
-#### HTML5 and CSS3
-To design web pages, We use HTML and CSS. HTML structures content with tags, while CSS styles it with properties like fonts and colors. Together, they create the structure and design for the website.
+#### HTML5, CSS3 and JavaScript
+To design web pages, We use HTML and CSS. HTML structures content with tags, while CSS styles it with properties like fonts and colors. Together, they create the structure and design for the website.JavaScript is a programming language that is very versatile and is mainly used for web development. It allows interactive and dynamic elements to be added to web pages, making client-side scripting and manipulation of HTML and CSS possible.
 #### ReactJs
-React.js is a powerful tool for building web application user interfaces (UIs). Developed by Facebook, it has become popular due to its component-based architecture, reusability, and efficient rendering. React makes managing and maintaining large-scale applications easier with features like Virtual DOM, declarative syntax, and one-way data binding. JSX allows developers to write HTML-like code within JavaScript, and React Router is a popular library for implementing routing in React applications. However, it's important to note that React.js is just one piece of the puzzle when building a complete web application. Additional tools and frameworks are needed to handle server-side logic, data storage, and API communication.
+React.js is a powerful tool for building web application user interfaces (UIs). Developed by Facebook, it has become popular due to its component-based architecture, reusability, and efficient rendering. React makes managing and maintaining large-scale applications easier with features like Virtual DOM, declarative syntax, and one-way data binding. JSX allows us to write HTML-like code within JavaScript, and React Router is a popular library for implementing routing in React applications. However, it's important to note that React.js is just one piece of the puzzle when building a complete web application. Additional tools and frameworks are needed to handle server-side logic, data storage, and API communication.
 #### Tailwind CSS
-Tailwind CSS is a customizable and responsive CSS framework that gives developers more control over styling with utility classes instead of pre-designed components. It's great for rapidly prototyping user interfaces and ideal for front-end developers looking for a utility-first CSS framework.
+Tailwind CSS is a customizable and responsive CSS framework that gives us more control over styling with utility classes instead of pre-designed components. It's great for rapidly prototyping user interfaces and ideal for front-end developers looking for a utility-first CSS framework.
+
+### MOBILE APP DEVELOPMENT
+#### Flutter
+Flutter is an open-source UI software development kit (SDK) created by Google to build native mobile, web, and desktop applications from a single codebase. Flutter uses the Dart programming language and provides a rich set of pre-designed widgets and tools that make creating visually appealing and performant applications easy. With its remarkable reload for rapid development, reactive framework, and platform-specific APIs for accessing device features, Flutter has become a popular choice for cross-platform development. We can write once and deploy to multiple platforms, saving time and resources.
+
+### CONNECTION BETWEEN UI AND BACKEND 
+### REST APIs and JSON 
+REST APIs use HTTP to define conventions for creating web services that can be accessed by client apps. JSON is a common format for exchanging data between client and server. It's lightweight, easy to read, and flexible, making it an excellent choice for web development.
