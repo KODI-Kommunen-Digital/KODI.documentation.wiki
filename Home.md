@@ -3,11 +3,26 @@
 HEIDI - Heimat Digital is an open-source platform for cities, counties, and municipalities, offering residents digital citizen services and participation opportunities. The platform provides a range of functions accessible through a single login, enabling citizens, businesses, and associations to participate in city events and activities through digital means. These functions include booking appointments, interacting in association groups, forming carpools, and more. HEIDI is available nationwide and allows cities to customize their digital offerings by compiling modules to create tailored solutions.
 
 ### DATABASE SERVER
-#### Why MYSQL? 
+#### MYSQL
 MySQL is a popular open-source database management system that offers scalability and reliability. It supports SQL and can be used for various purposes, such as storing user information and powering CMS or e-commerce platforms. MySQL is flexible and compatible with multiple programming languages and platforms. It also provides built-in security features and supports replication for redundancy and high availability. MySQL is free to use, modify, and distribute under GPL, with a commercial version available for those who need additional features and support. 
 
-#### How is the data retrieved? 
-When you send a request to the database in this system architecture, it first goes to the core database. The core database then checks if the request is for it. If not, it connects to the appropriate city database using a dynamically created connection string that includes the hostname, server name, and password associated with the request. Once connected to the correct city database, the requested data is retrieved and returned as a response. This means that requests are always processed through the core database first, and if the request is for a specific city, the connection string is generated to retrieve the data from the corresponding city database.
+#### Data retrieved
+When you send a request to the database in this system architecture, it first goes to the core database. The core database then checks if the request is for it. If not, it connects to the appropriate city database using a dynamically created connection string that includes the hostname, server name, and password associated with the request. Once connected to the correct city database, the requested data is retrieved and returned as a response. This means that requests are always processed through the core database first. The connection string is generated to retrieve the data from the corresponding city database if the request is for a specific city.
+
+
+### BACKEND DEVELOPMENT
+#### NodeJs
+Node.js empowers to design of server-side apps with an event-driven, non-blocking I/O model that manages concurrent connections. It handles multiple requests simultaneously without obstructing other operations, making it suitable for scalable apps. Node.js simplifies development with JavaScript on the server side, a built-in package manager, and an extensive ecosystem of third-party libraries and frameworks. It's popular in web development, server-side scripting, API building, real-time apps, and microservices. Its multi-platform compatibility allows developers to write code once and run it on various operating systems.
+
+Server-side scripting is commonly used for various purposes, including:
+
+* Dynamic Web Pages: Server-side scripting enables the creation of dynamic web pages that can display customized content based on user input or database queries. The server can generate HTML, CSS, and JavaScript code on the fly, allowing for interactive and personalized user experiences.
+
+* Data Processing and Storage: Server-side scripts are often used to process and manipulate data on the server. This can involve tasks such as validating user input, performing calculations, interacting with databases, and handling file uploads.
+
+* User Authentication and Authorization: Server-side scripting is crucial for implementing user authentication and authorization mechanisms. It allows servers to verify user credentials, manage user sessions, and control access to different parts of a web application.
+
+* API Development: Server-side scripting is commonly used to build application programming interfaces (APIs) that allow different systems and services to communicate with each other. APIs provide a standardized way for clients to request and receive data from the server.
 
 > [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11675207/Flow.pdf)
 
