@@ -1,1 +1,1 @@
-# Welcome to HEImat DIgital - HEIDI
+# Welcome to HEIDI - Heimat Digital 
