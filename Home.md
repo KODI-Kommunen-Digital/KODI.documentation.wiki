@@ -27,3 +27,10 @@ Node.js empowers to design of server-side apps with an event-driven, non-blockin
 > [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11675207/Flow.pdf)
 
 > <img width="613" alt="Heidi-Heimat Digital" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/3b5777bf-0fe0-4dbd-84b0-3c24b7d6d7ce">
+
+### FRONTEND DEVELOPMENT
+
+#### ReactJs
+React.js is a powerful tool for building web application user interfaces (UIs). Developed by Facebook, it has become popular due to its component-based architecture, reusability, and efficient rendering. With features like the Virtual DOM, declarative syntax, and one-way data binding, React makes managing and maintaining large-scale applications easier. JSX allows developers to write HTML-like code within JavaScript, and React Router is a popular library for implementing routing in React applications. However, it's important to note that React.js is just one piece of the puzzle when building a complete web application. Additional tools and frameworks are needed to handle server-side logic, data storage, and API communication.
+#### Tailwind CSS
+Tailwind CSS is a customizable and responsive CSS framework that gives developers more control over styling with utility classes instead of pre-designed components. It's great for rapidly prototyping user interfaces and ideal for front-end developers looking for a utility-first CSS framework.
