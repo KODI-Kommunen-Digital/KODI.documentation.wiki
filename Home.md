@@ -23,6 +23,11 @@ Node.js empowers to design of server-side apps with an event-driven, non-blockin
 * User Authentication and Authorization: Server-side scripting is crucial for implementing user authentication and authorization mechanisms. It allows servers to verify user credentials, manage user sessions, and control access to different parts of a web application.
 
 * API Development: Server-side scripting is commonly used to build application programming interfaces (APIs) that allow different systems and services to communicate. APIs provide a standardized way for clients to request and receive data from the server.
+#### SSL
+SSL is a security protocol that encrypts data, verifies server and client identity, ensures data integrity, uses certificates to establish trust, and is often used with HTTP to create secure connections.
+#### CLOUD
+Open Telecom Cloud is a cloud computing platform offered by Deutsche Telekom. It provides server hosting services through scalable virtual machines (VMs) with configurable resources. OTC offers storage options and networking features for efficient data management and secure communication. It also includes APIs and automation tools for easy integration and provides robust security measures and compliance standards.
+
 
 > [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11675207/Flow.pdf)
 
@@ -34,12 +39,14 @@ To design web pages, We use HTML and CSS. HTML structures content with tags, whi
 #### ReactJs
 React.js is a powerful tool for building web application user interfaces (UIs). Developed by Facebook, it has become popular due to its component-based architecture, reusability, and efficient rendering. React makes managing and maintaining large-scale applications easier with features like Virtual DOM, declarative syntax, and one-way data binding. JSX allows us to write HTML-like code within JavaScript, and React Router is a popular library for implementing routing in React applications. However, it's important to note that React.js is just one piece of the puzzle when building a complete web application. Additional tools and frameworks are needed to handle server-side logic, data storage, and API communication.
 #### Tailwind CSS
-Tailwind CSS is a customizable and responsive CSS framework that gives us more control over styling with utility classes instead of pre-designed components. It's great for rapidly prototyping user interfaces and ideal for front-end developers looking for a utility-first CSS framework.
+Tailwind CSS is a customizable and responsive CSS framework that gives us more control over styling with utility classes instead of pre-designed components. It's great for rapidly prototyping user interfaces and ideal for frontend developers looking for a utility-first CSS framework.
 
 ### MOBILE APP DEVELOPMENT
 #### Flutter
-Flutter is an open-source UI software development kit (SDK) created by Google to build native mobile, web, and desktop applications from a single codebase. Flutter uses the Dart programming language and provides a rich set of pre-designed widgets and tools that make creating visually appealing and performant applications easy. With its remarkable reload for rapid development, reactive framework, and platform-specific APIs for accessing device features, Flutter has become a popular choice for cross-platform development. We can write once and deploy to multiple platforms, saving time and resources.
+Flutter is an open-source UI software development kit (SDK) created by Google to build native mobile, web, and desktop applications from a single codebase. Flutter uses the Dart programming language and provides a rich set of pre-designed widgets and tools that make creating visually appealing and performant applications easy. Flutter has become a popular choice for cross-platform development with its remarkable reload for rapid development, reactive framework, and platform-specific APIs for accessing device features. We can write once and deploy to multiple platforms, saving time and resources.
 
 ### CONNECTION BETWEEN UI AND BACKEND 
 ### REST APIs and JSON 
-REST APIs use HTTP to define conventions for creating web services that can be accessed by client apps. JSON is a common format for exchanging data between client and server. It's lightweight, easy to read, and flexible, making it an excellent choice for web development.
+REST APIs use HTTP to define conventions for creating web services that client apps can access. JSON is a standard format for exchanging data between client and server. It's lightweight, easy to read, and flexible, making it an excellent choice for web development.
+
+HEIDI - Heimat Digital utilizes Node.js and server-side scripting for hosting and backend functions, React.js with Tailwind CSS for user interface design, and REST APIs with JSON responses for efficient communication with external systems. To ensure data transmission security, SSL encryption is employed, while the Open Telecom Cloud provides a dependable and scalable infrastructure for server hosting needs. HEIDI also takes advantage of Open Telecom Cloud's virtual machines, storage options, networking capabilities, and security features to provide customized digital solutions for cities, counties, and municipalities, ensuring a robust and secure environment for the application. Furthermore, HEIDI's mobile app is now accessible on both iOS and Android devices, with a visually appealing and high-performing user interface created using Flutter, a UI software development kit. Residents can utilize the app to access digital citizen services, participate in city events, schedule appointments, interact with association groups, and more.
