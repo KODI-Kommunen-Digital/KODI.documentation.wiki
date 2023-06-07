@@ -30,7 +30,7 @@ Node.js empowers to design of server-side apps with an event-driven, non-blockin
 
 ### FRONTEND DEVELOPMENT
 #### HTML5 and CSS3
-To design web pages, learn HTML and CSS. HTML structures content with tags, while CSS styles it with properties like fonts and colors. Together, they create the structure and design for your website.
+To design web pages, We use HTML and CSS. HTML structures content with tags, while CSS styles it with properties like fonts and colors. Together, they create the structure and design for the website.
 #### ReactJs
 React.js is a powerful tool for building web application user interfaces (UIs). Developed by Facebook, it has become popular due to its component-based architecture, reusability, and efficient rendering. React makes managing and maintaining large-scale applications easier with features like Virtual DOM, declarative syntax, and one-way data binding. JSX allows developers to write HTML-like code within JavaScript, and React Router is a popular library for implementing routing in React applications. However, it's important to note that React.js is just one piece of the puzzle when building a complete web application. Additional tools and frameworks are needed to handle server-side logic, data storage, and API communication.
 #### Tailwind CSS
