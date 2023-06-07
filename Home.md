@@ -1,5 +1,6 @@
 # Welcome to HEIDI - Heimat Digital 
-##### HEIDI - Heimat Digital is an open-source platform for cities, counties, and municipalities offering residents digital citizen services and participation opportunities. The platform provides a range of functions accessible through a single login, enabling citizens, businesses, and associations to participate in city events and activities through digital means. These functions include booking appointments, interacting in association groups, forming carpools, and more. HEIDI is available nationwide and allows cities to customize their digital offerings by compiling modules to create tailored solutions.
+##### Why HEIDI? 
+HEIDI - Heimat Digital is an open-source platform for cities, counties, and municipalities offering residents digital citizen services and participation opportunities. The platform provides a range of functions accessible through a single login, enabling citizens, businesses, and associations to participate in city events and activities through digital means. These functions include booking appointments, interacting in association groups, forming carpools, and more. HEIDI is available nationwide and allows cities to customize their digital offerings by compiling modules to create tailored solutions.
 
 
 
