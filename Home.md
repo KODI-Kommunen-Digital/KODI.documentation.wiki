@@ -9,6 +9,6 @@ MySQL is a popular open-source database management system that offers scalabilit
 #### How is the data retrieved? 
 When you send a request to the database in this system architecture, it first goes to the core database. The core database then checks if the request is for it. If not, it connects to the appropriate city database using a dynamically created connection string that includes the hostname, server name, and password associated with the request. Once connected to the correct city database, the requested data is retrieved and returned as a response. This means that requests are always processed through the core database first, and if the request is for a specific city, the connection string is generated to retrieve the data from the corresponding city database.
 
-> [Flowchart.pdf](https://github.com/HEIDI-Heimat-Digital/documentation/files/11675207/Flow.pdf)
+> [SystemArchitecture.pdf](https://github.com/HEIDI-Heimat-Digital/documentation/files/11675207/Flow.pdf)
 
 > <img width="613" alt="Heidi-Heimat Digital" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/3b5777bf-0fe0-4dbd-84b0-3c24b7d6d7ce">
