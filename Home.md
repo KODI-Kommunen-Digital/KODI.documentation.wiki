@@ -14,15 +14,15 @@ When you send a request to the database in this system architecture, it first go
 #### NodeJs
 Node.js empowers to design of server-side apps with an event-driven, non-blocking I/O model that manages concurrent connections. It handles multiple requests simultaneously without obstructing other operations, making it suitable for scalable apps. Node.js simplifies development with JavaScript on the server side, a built-in package manager, and an extensive ecosystem of third-party libraries and frameworks. It's popular in web development, server-side scripting, API building, real-time apps, and microservices. Its multi-platform compatibility allows developers to write code once and run it on various operating systems.
 
-Server-side scripting is commonly used for various purposes, including:
+#### Server-side scripting
 
 * Dynamic Web Pages: Server-side scripting enables the creation of dynamic web pages that can display customized content based on user input or database queries. The server can generate HTML, CSS, and JavaScript code on the fly, allowing for interactive and personalized user experiences.
 
-* Data Processing and Storage: Server-side scripts are often used to process and manipulate data on the server. This can involve tasks such as validating user input, performing calculations, interacting with databases, and handling file uploads.
+* Data Processing and Storage: Server-side scripts are often used to process and manipulate data on the server. This can involve validating user input, performing calculations, interacting with databases, and handling file uploads.
 
 * User Authentication and Authorization: Server-side scripting is crucial for implementing user authentication and authorization mechanisms. It allows servers to verify user credentials, manage user sessions, and control access to different parts of a web application.
 
-* API Development: Server-side scripting is commonly used to build application programming interfaces (APIs) that allow different systems and services to communicate with each other. APIs provide a standardized way for clients to request and receive data from the server.
+* API Development: Server-side scripting is commonly used to build application programming interfaces (APIs) that allow different systems and services to communicate. APIs provide a standardized way for clients to request and receive data from the server.
 
 > [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11675207/Flow.pdf)
 
