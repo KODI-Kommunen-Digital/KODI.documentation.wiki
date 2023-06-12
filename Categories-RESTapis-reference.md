@@ -9,7 +9,8 @@
 
     ***Response payload***: Fetches all the categories.\
      For example: 
-      ```{
+      ```
+    {
     "status": "success",
     "data": [
         {
@@ -33,19 +34,18 @@
 
     ***Response payload***:Fetches all the subcategories of a `categoryId`.\
       For example: 
-       ```{ 
-             "status": "success",
-             "data": [
-                   {
-                    "id": 1,
-                    "name": "Newsflash",
-                    "categoryId": 1
-                   },
-                  {
-                   "id": 2,
-                   "name": "Alerts",
-                   "categoryId": 1
-                  }]}
-        ```
-       
-
+      ```
+      {
+      "status": "success",
+      "data": [
+              {
+              "id": 1,
+              "name": "Newsflash",
+              "categoryId": 1
+              },
+              {
+              "id": 2,
+              "name": "Alerts",
+              "categoryId": 1
+        }]}
+     ```
