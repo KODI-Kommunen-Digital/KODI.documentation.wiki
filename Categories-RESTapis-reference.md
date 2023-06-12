@@ -5,7 +5,6 @@
     /categories
 2. *`Method`*
     GET
-3. *`URL PARAMS`*
 
     ***Response payload***: Fetches all the categories.\
      For example: 
