@@ -7,7 +7,8 @@
 2. *`Method`*
     GET
 
-    ***Response payload***: Payload Response will return all the city names, Ids, and images. For example:
+    ***Response payload***: Payload Response will return all the city names, Ids, and images.\
+    For example:
       ```
       {  
        "status": "success", 
@@ -16,6 +17,6 @@
               "name": "City 1"
               "image": "image_name.jpg"}
                ]}
-}
-```
+        }
+       ```
 
