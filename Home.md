@@ -6,6 +6,8 @@ HEIDI - Heimat Digital is an open-source platform for cities, counties, and muni
 HEIDI - Heimat Digital utilizes Node.js and server-side scripting for hosting and backend functions, React.js with Tailwind CSS for user interface design, and REST APIs with JSON responses for efficient communication with external systems. To ensure data transmission security, SSL encryption is employed, while the Open Telecom Cloud provides a dependable and scalable infrastructure for server hosting needs. HEIDI also takes advantage of Open Telecom Cloud's virtual machines, storage options, networking capabilities, and security features to provide customized digital solutions for cities, counties, and municipalities, ensuring a robust and secure environment for the application. Furthermore, HEIDI's mobile app is now accessible on iOS and Android devices, with a visually appealing and high-performing user interface created using Flutter, a UI software development kit. Residents can utilize the app to access digital citizen services, participate in city events, schedule appointments, interact with association groups, and more.
 
 ### SYSTEM ARCHITECTURE
+The system architecture provides a blueprint for development, deployment, and maintenance. The database has two 
+
 
 > [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11718997/updated.Heidi.pdf)
 
@@ -15,8 +17,8 @@ HEIDI - Heimat Digital utilizes Node.js and server-side scripting for hosting an
 #### MYSQL
 MySQL is a popular open-source database management system that offers scalability and reliability. It supports SQL and can be used for various purposes, such as storing user information and powering CMS or e-commerce platforms. MySQL is flexible and compatible with multiple programming languages and platforms. It also provides built-in security features and supports replication for redundancy and high availability. MySQL is free to use, modify, and distribute under GPL, with a commercial version available for those who need additional features and support. 
 
-#### Data retrieved
-When you send a request to the database in this system architecture, it first goes to the core database. The core database then checks if the request is for it. If not, it connects to the appropriate city database using a dynamically created connection string that includes the hostname, server name, and password associated with the request. Once connected to the correct city database, the requested data is retrieved and returned as a response. This means that requests are always processed through the core database first. The connection string is generated to retrieve the data from the corresponding city database if the request is for a specific city.
+#### Data retrieval
+When you send a request to the database in this system architecture, the REST APIs check if the request is for the core or city database. If it is core, it connects to the core database. if not, it connects to the appropriate city database using a connection string that includes the hostname, server name, and password associated with the request in the core database. Once connected to the correct city database, the requested data is retrieved and returned as a response. This means that requests are always processed through the core database first. The connection string is generated to retrieve the data from the corresponding city database if the request is for a specific city.
 
 
 ### BACKEND DEVELOPMENT
