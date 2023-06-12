@@ -4,28 +4,8 @@
     /citizenServices
 2. *`Method`*
     GET
-3. *`URL-PARAMS`*
 
-***Required***: We need to add `cityID` /citizenServices?:cityId.
-    
-``` 
-For Example:
-{
-    "status": "success",
-    "data": [
-        {
-            "id": 2,
-            "cityId": 2,
-            "title": "Termine buchen",
-            "image": "admin/CitizenService2.jpg",
-            "link": "https://open-telekom-cloud.com/en"
-        }
-    ]
-} 
-```
 ***Response payload***:.Citizen Services are going digital, making it easy to book appointments and apply for driver's licenses from anywhere and anytime. When we fetch citizenServices API, we receive citizenServicesId, cityId, title, image, and link.
-
-     
 
  ```  
 For example: 
@@ -48,4 +28,23 @@ For example:
         }
     ]
 }
+```
+3. *`URL-PARAMS`*
+
+***Optional***: We can add `cityID` to retrieve only that city's services
+    
+``` 
+For Example: /citizenServices?cityId=2
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 2,
+            "cityId": 2,
+            "title": "Termine buchen",
+            "image": "admin/CitizenService2.jpg",
+            "link": "https://open-telekom-cloud.com/en"
+        }
+    ]
+} 
 ```
