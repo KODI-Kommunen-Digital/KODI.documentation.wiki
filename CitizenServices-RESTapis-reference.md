@@ -7,8 +7,9 @@
 3. *`URL-PARAMS`*
 
 ***Required***: We need to add `cityID` /citizenServices?:cityId.
-    `For Example:`
+    
 ``` 
+For Example:
 {
     "status": "success",
     "data": [
@@ -24,9 +25,10 @@
 ```
 ***Response payload***:.Citizen Services are going digital, making it easy to book appointments and apply for driver's licenses from anywhere and anytime. When we fetch citizenServices API, we receive citizenServicesId, cityId, title, image, and link.
 
-      `For example: `
+     
 
- ```
+ ```  
+For example: 
 {
     "status": "success",
     "data": [
