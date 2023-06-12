@@ -24,8 +24,9 @@
     `For Example: /categories/1/subcategories`
 
     ***Response payload***: Payload Response for the  chatmessage sent by the user.\
-      `For example: 
-       ``` { "status": "success",
+      For example: 
+       ``` 
+           { "status": "success",
              "data": [
                    {
                     "id": 1,
@@ -37,6 +38,7 @@
                    "name": "Alerts",
                    "categoryId": 1
                   }]
-          }} ```
-       `
+          }} 
+        ```
+       
 
