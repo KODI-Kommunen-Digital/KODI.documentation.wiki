@@ -5,6 +5,12 @@ HEIDI - Heimat Digital is an open-source platform for cities, counties, and muni
 ### HEIDI DEVELOPMENT
 HEIDI - Heimat Digital utilizes Node.js and server-side scripting for hosting and backend functions, React.js with Tailwind CSS for user interface design, and REST APIs with JSON responses for efficient communication with external systems. To ensure data transmission security, SSL encryption is employed, while the Open Telecom Cloud provides a dependable and scalable infrastructure for server hosting needs. HEIDI also takes advantage of Open Telecom Cloud's virtual machines, storage options, networking capabilities, and security features to provide customized digital solutions for cities, counties, and municipalities, ensuring a robust and secure environment for the application. Furthermore, HEIDI's mobile app is now accessible on iOS and Android devices, with a visually appealing and high-performing user interface created using Flutter, a UI software development kit. Residents can utilize the app to access digital citizen services, participate in city events, schedule appointments, interact with association groups, and more.
 
+### SYSTEM ARCHITECTURE
+
+> [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11718997/updated.Heidi.pdf)
+
+> <img width="572" alt="Heidi-system-architecture" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/c10406ee-fb7e-429f-b31e-cb1daebec718">
+
 ### DATABASE SERVER
 #### MYSQL
 MySQL is a popular open-source database management system that offers scalability and reliability. It supports SQL and can be used for various purposes, such as storing user information and powering CMS or e-commerce platforms. MySQL is flexible and compatible with multiple programming languages and platforms. It also provides built-in security features and supports replication for redundancy and high availability. MySQL is free to use, modify, and distribute under GPL, with a commercial version available for those who need additional features and support. 
@@ -30,11 +36,6 @@ Node.js empowers to design of server-side apps with an event-driven, non-blockin
 SSL is a security protocol that encrypts data, verifies server and client identity, ensures data integrity, uses certificates to establish trust, and is often used with HTTP to create secure connections.
 #### CLOUD
 Open Telecom Cloud is a cloud computing platform offered by Deutsche Telekom. It provides server hosting services through scalable virtual machines (VMs) with configurable resources. OTC offers storage options and networking features for efficient data management and secure communication. It also includes APIs and automation tools for easy integration and provides robust security measures and compliance standards.
-
-
-> [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11718997/updated.Heidi.pdf)
-
-> <img width="572" alt="Heidi-system-architecture" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/c10406ee-fb7e-429f-b31e-cb1daebec718">
 
 ### FRONTEND DEVELOPMENT
 #### HTML5, CSS3 and JavaScript
