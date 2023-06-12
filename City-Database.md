@@ -15,8 +15,8 @@
       `For Example : {activeDS: "" activeTable: "" activeTableData: null key: 0.34837326682125935 message: "load  covid19 dataset"}` 
       `{renderSuggestion: false sender: "user" senderName: "user" suggestionParams: null temporaryData: false timestamp: 1621592279208}`
 
-    ***Response payload***: Payload Response for the  chatmessage sent by the user.\
-      `For example: { "dsData": [{"data": [] }], "activeTable": "", "label": "covid19", "activeDS": ""}`
+    ***Response payload***: Payload Response will return all the city names, Ids and images.\
+      `For example: {"status": "success", "data": [{"id": 1, "name": "City 1", "image": null}]}`
 
 ## List all entities
  `Name and Columns for dialogflow .`
