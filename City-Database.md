@@ -18,5 +18,5 @@
               "image": "image_name.jpg"}
                ]}
         }
-       ```
+      ```
 
