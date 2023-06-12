@@ -1,6 +1,5 @@
-# RESTful API Reference
+# Cities RESTful API Reference
 
-## Cities
  `Get all the cities list`
 1. *`URL`* 
     /cities
