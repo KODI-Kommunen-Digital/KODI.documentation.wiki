@@ -39,13 +39,13 @@
       "status": "success",
       "data": [
               {
-              "id": 1,
-              "name": "Newsflash",
-              "categoryId": 1
+                "id": 1,
+                "name": "Newsflash",
+                "categoryId": 1
               },
               {
-              "id": 2,
-              "name": "Alerts",
-              "categoryId": 1
+                "id": 2,
+                "name": "Alerts",
+                "categoryId": 1
         }]}
      ```
