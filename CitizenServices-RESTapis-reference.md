@@ -6,7 +6,7 @@
     GET
 3. *`URL-PARAMS`*
 
-    ***Required***: We need to add `cityID` /citizenServices?:cityId .\
+    ***Required***: We need to add `cityID` /citizenServices?:cityId.
     `For Example:`
 ``` 
 {
@@ -22,7 +22,7 @@
     ]
 } 
 ```
-***Response payload***:.Citizen Services are going digital, making it easy to book appointments and apply for driver's licenses from anywhere and anytime.\
+***Response payload***:.Citizen Services are going digital, making it easy to book appointments and apply for driver's licenses from anywhere and anytime. When we fetch citizenServices API, we receive citizenServicesId, cityId, title, image, and link.
 
       `For example: `
 
