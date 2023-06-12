@@ -7,7 +7,7 @@
     GET
 3. *`URL PARAMS`*
 
-    ***Response payload***: Payload Response for the  chatmessage sent by the user.\
+    ***Response payload***: Fetches all the categories.\
      For example: 
       ```{
     "status": "success",
@@ -27,18 +27,14 @@
 ## List all subcategories
  `To fetch the list of all categories .`
 1. *`URL`* 
-    /categories/:id/subcategories
+    /categories/:categoryId/subcategories
 2. *`Method`*
     GET
-3. *`URL PARAMS`*
 
-    ***Required***:  Category Id.\
-    `For Example: /categories/1/subcategories`
-
-    ***Response payload***: Payload Response for the  chatmessage sent by the user.\
+    ***Response payload***:Fetches all the subcategories of a `categoryId`.\
       For example: 
-       ``` 
-           { "status": "success",
+       ```{ 
+             "status": "success",
              "data": [
                    {
                     "id": 1,
@@ -49,8 +45,7 @@
                    "id": 2,
                    "name": "Alerts",
                    "categoryId": 1
-                  }]
-          }} 
+                  }]}
         ```
        
 
