@@ -6,7 +6,7 @@ HEIDI - Heimat Digital is an open-source platform for cities, counties, and muni
 HEIDI - Heimat Digital utilizes Node.js and server-side scripting for hosting and backend functions, React.js with Tailwind CSS for user interface design, and REST APIs with JSON responses for efficient communication with external systems. To ensure data transmission security, SSL encryption is employed, while the Open Telecom Cloud provides a dependable and scalable infrastructure for server hosting needs. HEIDI also takes advantage of Open Telecom Cloud's virtual machines, storage options, networking capabilities, and security features to provide customized digital solutions for cities, counties, and municipalities, ensuring a robust and secure environment for the application. Furthermore, HEIDI's mobile app is now accessible on iOS and Android devices, with a visually appealing and high-performing user interface created using Flutter, a UI software development kit. Residents can utilize the app to access digital citizen services, participate in city events, schedule appointments, interact with association groups, and more.
 
 ### SYSTEM ARCHITECTURE
-The system architecture provides a blueprint for development, deployment, and maintenance. The database has two 
+The system architecture provides a blueprint for development, deployment, and maintenance. We use this database structure if the city
 
 
 > [SystemArchitecture](https://github.com/HEIDI-Heimat-Digital/documentation/files/11718997/updated.Heidi.pdf)
