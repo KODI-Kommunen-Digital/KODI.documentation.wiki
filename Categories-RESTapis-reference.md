@@ -11,18 +11,19 @@
      For example: 
       ```
     {
-    "status": "success",
-    "data": [
-        {
-            "id": 1,
-            "name": "News",
-            "noOfSubcategories": 8
-        },
-        {
-            "id": 2,
-            "name": "Road works / Traffic",
-            "noOfSubcategories": 0
-        }]}
+       "status": "success",
+       "data": [
+               {
+                 "id": 1,
+                 "name": "News",
+                 "noOfSubcategories": 8
+               },
+               {
+                 "id": 2,
+                 "name": "Road works / Traffic",
+                 "noOfSubcategories": 0
+               }
+   ]}
       ```
 
 ## List all subcategories
@@ -36,16 +37,17 @@
       For example: 
       ```
       {
-      "status": "success",
-      "data": [
-              {
-                "id": 1,
-                "name": "Newsflash",
-                "categoryId": 1
-              },
-              {
-                "id": 2,
-                "name": "Alerts",
-                "categoryId": 1
-        }]}
+       "status": "success",
+       "data": [
+               {
+                  "id": 1,
+                  "name": "Newsflash",
+                  "categoryId": 1
+               },
+               {
+                 "id": 2,
+                 "name": "Alerts",
+                 "categoryId": 1
+               }
+       ]}
      ```
