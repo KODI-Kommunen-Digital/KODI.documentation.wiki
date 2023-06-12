@@ -8,9 +8,21 @@
 3. *`URL PARAMS`*
 
     ***Response payload***: Payload Response for the  chatmessage sent by the user.\
-      `For example: 
-      ```{ "dsData": [{"data": [] }], "activeTable": "", "label": "covid19", "activeDS": ""}```
-      `
+     For example: 
+      ```{
+    "status": "success",
+    "data": [
+        {
+            "id": 1,
+            "name": "News",
+            "noOfSubcategories": 8
+        },
+        {
+            "id": 2,
+            "name": "Road works / Traffic",
+            "noOfSubcategories": 0
+        }]}
+      ```
 
 ## List all subcategories
  `To fetch the list of all categories .`
