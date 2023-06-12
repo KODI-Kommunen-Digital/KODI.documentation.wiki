@@ -6,7 +6,7 @@
     GET
 3. *`URL-PARAMS`*
 
-    ***Required***: We need to add `cityID` /citizenServices?:cityId.
+***Required***: We need to add `cityID` /citizenServices?:cityId.
     `For Example:`
 ``` 
 {
