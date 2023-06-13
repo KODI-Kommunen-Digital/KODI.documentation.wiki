@@ -1,0 +1,179 @@
+## Get all the listings of a city 
+ `Response  to the user's GET request.`
+1. *`URL`* 
+    /listings
+2. *`Method`*
+    GET
+
+***Response payload***:.When we fetch City listings API, we receive the below listings.
+
+ ```  
+For example: 
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 2,
+            "userId": 3,
+            "title": "title",
+            "place": "paderborn",
+            "description": "desc",
+            "media": null,
+            "categoryId": 1,
+            "subcategoryId": null,
+            "address": null,
+            "email": "abc@gmail.com",
+            "phone": "014526371829",
+            "website": null,
+            "price": null,
+            "discountPrice": null,
+            "logo": "user_7/1683100231384.jpeg",
+            "statusId": 3,
+            "sourceId": 1,
+            "longitude": null,
+            "latitude": null,
+            "villageId": null,
+            "startDate": null,
+            "endDate": null,
+            "createdAt": "2023-05-03T05:50:54.000Z"
+        }
+    ]
+}
+```
+## Post all the listings of a city 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /listings
+2. *`Method`*
+    POST
+***Request Payload***: When we post a listing, we require the below data.\
+```  
+For example: 
+{
+    "userId": 4,
+    "title": "Title",
+    "place": "salzkotten",
+    "description": "salzkotten",
+    "categoryId": 1,
+    "address": "Lbdscunwiedni",
+    "email": "nidsnicn@example.com",
+    "phone": "+4915783520250",
+    "website": "www.eventkwfnikcns.com",
+    "price": 350,
+    "discountPrice": 330.5,
+    "logo": "logo.link",
+    "statusId": 1,
+    "sourceId": 1,
+    "longitude": 245.65,
+    "latitude": 22.456,
+    "villageId": 1,
+    "startDate": "2015-04-02T14:30:45.000",
+    "endDate": "2015-04-01T08:30:45.000"
+}
+```
+***Response payload***:.When we post a listing, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+    "id": 23
+}
+```
+
+
+## Get a particular listing of a city.
+ `Response  to the user's GET request.`
+1. *`URL`* 
+    /listings/:listingsId
+2. *`Method`*
+    GET
+
+***Response payload***:.When we fetch a particular listing, we need to fetch by Id.
+
+ ```  
+For example: /listings/2
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 2,
+            "userId": 3,
+            "title": "title",
+            "place": "paderborn",
+            "description": "desc",
+            "media": null,
+            "categoryId": 1,
+            "subcategoryId": null,
+            "address": null,
+            "email": "abc@gmail.com",
+            "phone": "014526371829",
+            "website": null,
+            "price": null,
+            "discountPrice": null,
+            "logo": "user_7/1683100231384.jpeg",
+            "statusId": 3,
+            "sourceId": 1,
+            "longitude": null,
+            "latitude": null,
+            "villageId": null,
+            "startDate": null,
+            "endDate": null,
+            "createdAt": "2023-05-03T05:50:54.000Z"
+        }
+    ]
+}
+```
+
+
+## Patch a particular listing of a city.
+ `Response  to the user's update request.`
+1. *`URL`* 
+    /listings/:listingsId
+2. *`Method`*
+    PATCH
+
+***Request Payload***: We make the required changes when we want to update a listing.
+```  
+For example, we are updating the title, place, and description here.
+{
+    "userId": 4,
+    "title": "Pb_Title",
+    "place": "Paderborn",
+    "description": "Paderborn",
+    "categoryId": 1,
+    "address": "Lbdscunwiedni",
+    "email": "nidsnicn@example.com",
+    "phone": "+4915783520250",
+    "website": "www.eventkwfnikcns.com",
+    "price": 350,
+    "discountPrice": 330.5,
+    "logo": "logo.link",
+    "statusId": 1,
+    "sourceId": 1,
+    "longitude": 245.65,
+    "latitude": 22.456,
+    "villageId": 1,
+    "startDate": "2015-04-02T14:30:45.000",
+    "endDate": "2015-04-01T08:30:45.000"
+}
+```
+***Response payload***:When we successfully update a listing, we receive the below status.
+```  
+{
+    "status": "success",
+}
+```
+
+## Delete a particular listing of a city.
+ `Response  to the user's delete request.`
+1. *`URL`* 
+    /users/
+2. *`Method`*
+    DELETE
+
+***Response payload***:When we successfully delete a listing, we receive the below status.
+```  
+{
+    "status": "success",
+}
+```
