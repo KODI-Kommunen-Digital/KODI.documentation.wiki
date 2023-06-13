@@ -14,7 +14,7 @@ For example:
     "data": [
         {
             "id": 2,
-            "userId": 2,
+            "userId": 3,
             "title": "title",
             "place": "paderborn",
             "description": "desc",
@@ -46,6 +46,36 @@ For example:
     /listings
 2. *`Method`*
     POST
- ***Request Payload***: Payload for the message sent.\
-
-***Response payload***:.When we fetch City listings API, we receive the below listings.
+***Request Payload***: When we post a listing, we require the below data.\
+```  
+For example: 
+{
+    "userId": 4,
+    "title": "Title",
+    "place": "salzkotten",
+    "description": "salzkotten",
+    "categoryId": 1,
+    "address": "Lbdscunwiedni",
+    "email": "nidsnicn@example.com",
+    "phone": "+4915783520250",
+    "website": "www.eventkwfnikcns.com",
+    "price": 350,
+    "discountPrice": 330.5,
+    "logo": "logo.link",
+    "statusId": 1,
+    "sourceId": 1,
+    "longitude": 245.65,
+    "latitude": 22.456,
+    "villageId": 1,
+    "startDate": "2015-04-02T14:30:45.000",
+    "endDate": "2015-04-01T08:30:45.000"
+}
+```
+***Response payload***:.When we post a listing, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+    "id": 23
+}
+```
