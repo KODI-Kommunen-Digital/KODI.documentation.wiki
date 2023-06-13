@@ -123,3 +123,44 @@ For example: /listings/2
     ]
 }
 ```
+
+
+## Update a particular listing of a city.
+ `Response  to the user's update request.`
+1. *`URL`* 
+    /listings/:listingsId
+2. *`Method`*
+    PATCH
+
+***Request Payload***: We make the required changes when we want to update a listing.
+```  
+For example: Here we are updating the title, place, and description.
+{
+    "userId": 4,
+    "title": "Pb_Title",
+    "place": "Paderborn",
+    "description": "Paderborn",
+    "categoryId": 1,
+    "address": "Lbdscunwiedni",
+    "email": "nidsnicn@example.com",
+    "phone": "+4915783520250",
+    "website": "www.eventkwfnikcns.com",
+    "price": 350,
+    "discountPrice": 330.5,
+    "logo": "logo.link",
+    "statusId": 1,
+    "sourceId": 1,
+    "longitude": 245.65,
+    "latitude": 22.456,
+    "villageId": 1,
+    "startDate": "2015-04-02T14:30:45.000",
+    "endDate": "2015-04-01T08:30:45.000"
+}
+```
+***Response payload***:When we update a listing, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+}
+```
