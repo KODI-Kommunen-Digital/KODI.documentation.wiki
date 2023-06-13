@@ -125,7 +125,7 @@ For example: /listings/2
 ```
 
 
-## Update a particular listing of a city.
+## Patch a particular listing of a city.
  `Response  to the user's update request.`
 1. *`URL`* 
     /listings/:listingsId
@@ -134,7 +134,7 @@ For example: /listings/2
 
 ***Request Payload***: We make the required changes when we want to update a listing.
 ```  
-For example: Here we are updating the title, place, and description.
+For example, we are updating the title, place, and description here.
 {
     "userId": 4,
     "title": "Pb_Title",
@@ -158,6 +158,21 @@ For example: Here we are updating the title, place, and description.
 }
 ```
 ***Response payload***:When we update a listing, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+}
+```
+
+## Delete a particular listing of a city.
+ `Response  to the user's delete request.`
+1. *`URL`* 
+    /listings/:listingsId
+2. *`Method`*
+    DELETE
+
+***Response payload***:When we delete a listing, we receive the below status.
 ```  
 For example: 
 {
