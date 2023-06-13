@@ -1,8 +1,7 @@
-# yet to edit
-## Get all the listings of a city 
+## Get the user details with the help of userId 
  `Response  to the user's GET request.`
 1. *`URL`* 
-    /listings
+    /users/:id
 2. *`Method`*
     GET
 
@@ -12,114 +11,100 @@
 For example: 
 {
     "status": "success",
-    "data": [
-        {
-            "id": 2,
-            "userId": 3,
-            "title": "title",
-            "place": "paderborn",
-            "description": "desc",
-            "media": null,
-            "categoryId": 1,
-            "subcategoryId": null,
-            "address": null,
-            "email": "abc@gmail.com",
-            "phone": "014526371829",
-            "website": null,
-            "price": null,
-            "discountPrice": null,
-            "logo": "user_7/1683100231384.jpeg",
-            "statusId": 3,
-            "sourceId": 1,
-            "longitude": null,
-            "latitude": null,
-            "villageId": null,
-            "startDate": null,
-            "endDate": null,
-            "createdAt": "2023-05-03T05:50:54.000Z"
-        }
-    ]
+    "data": {
+        "id": 7,
+        "username": "ToCr",
+        "firstname": "Tom",
+        "lastname": "Cruise",
+        "email": "tom.cruise@gmail.com",
+        "phoneNumber": null,
+        "image": null,
+        "description": null,
+        "website": null,
+        "roleId": 1,
+        "password": "Password",
+        "emailVerified": 1,
+        "socialMedia": "{}"
+    }
 }
 ```
-## Post all the listings of a city 
+## Post all the log in detail 
  `Response  to the user's POST request.`
 1. *`URL`* 
-    /listings
+    /users/login
 2. *`Method`*
     POST
-***Request Payload***: When we post a listing, we require the below data.\
+***Request Payload***: When we post the login details, we must send the username and password.
 ```  
 For example: 
 {
-    "userId": 4,
-    "title": "Title",
-    "place": "salzkotten",
-    "description": "salzkotten",
-    "categoryId": 1,
-    "address": "Lbdscunwiedni",
-    "email": "nidsnicn@example.com",
-    "phone": "+4915783520250",
-    "website": "www.eventkwfnikcns.com",
-    "price": 350,
-    "discountPrice": 330.5,
-    "logo": "logo.link",
-    "statusId": 1,
-    "sourceId": 1,
-    "longitude": 245.65,
-    "latitude": 22.456,
-    "villageId": 1,
-    "startDate": "2015-04-02T14:30:45.000",
-    "endDate": "2015-04-01T08:30:45.000"
+    "username": "user1",
+    "password": "asdmnb12"
 }
 ```
-***Response payload***:.When we post a listing, we receive the below status.
+***Response payload***:.When we post login details, we receive the below status.
 ```  
 For example: 
 {
     "status": "success",
-    "id": 23
+    "data": {
+        "cityUsers": [
+            {
+                "cityId": 1,
+                "cityUserId": 3
+            },
+            {
+                "cityId": 2,
+                "cityUserId": 3
+            }
+        ],
+        "userId": 4,
+        "accessToken": "Here is your access token",
+        "refreshToken": "Here is your refresh token"
+    }
 }
 ```
 
 
-## Get a particular listing of a city.
+## Get all listings of a particular user.
  `Response  to the user's GET request.`
 1. *`URL`* 
-    /listings/:listingsId
+    /users/:userId/listings
 2. *`Method`*
     GET
 
-***Response payload***:.When we fetch a particular listing, we need to fetch by Id.
+***Response payload***:.When we fetch all listings of a particular user, we must fetch by Id.
 
  ```  
-For example: /listings/2
+For example: /users/3/listings
 {
     "status": "success",
     "data": [
         {
-            "id": 2,
+            "id": 23,
             "userId": 3,
-            "title": "title",
-            "place": "paderborn",
-            "description": "desc",
+            "title": "Listing2",
+            "place": Paderborn,
+            "description": "listing  desc",
             "media": null,
             "categoryId": 1,
             "subcategoryId": null,
-            "address": null,
-            "email": "abc@gmail.com",
-            "phone": "014526371829",
-            "website": null,
-            "price": null,
-            "discountPrice": null,
-            "logo": "user_7/1683100231384.jpeg",
-            "statusId": 3,
+            "address": "Lbdscunwiedni",
+            "email": "nidsnicn@example.com",
+            "phone": "+4915783520250",
+            "website": "www.eventkwfnikcns.com",
+            "price": 350,
+            "discountPrice": 330.5,
+            "logo": "logo.link",
+            "statusId": 1,
             "sourceId": 1,
-            "longitude": null,
-            "latitude": null,
-            "villageId": null,
-            "startDate": null,
-            "endDate": null,
-            "createdAt": "2023-05-03T05:50:54.000Z"
+            "longitude": 245.65,
+            "latitude": 22.456,
+            "villageId": 1,
+            "startDate": "2015-04-02T10:30:45.000Z",
+            "endDate": "2015-04-01T04:30:45.000Z",
+            "createdAt": "2023-06-13T04:21:16.000Z",
+            "cityId": 1
         }
     ]
 }
