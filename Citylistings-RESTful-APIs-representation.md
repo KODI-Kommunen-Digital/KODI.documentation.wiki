@@ -79,3 +79,47 @@ For example:
     "id": 23
 }
 ```
+
+
+## Get a particular listing of a city.
+ `Response  to the user's GET request.`
+1. *`URL`* 
+    /listings/:listingsId
+2. *`Method`*
+    GET
+
+***Response payload***:.When we fetch a particular listing, we need to fetch by Id.
+
+ ```  
+For example: /listings/2
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 2,
+            "userId": 3,
+            "title": "title",
+            "place": "paderborn",
+            "description": "desc",
+            "media": null,
+            "categoryId": 1,
+            "subcategoryId": null,
+            "address": null,
+            "email": "abc@gmail.com",
+            "phone": "014526371829",
+            "website": null,
+            "price": null,
+            "discountPrice": null,
+            "logo": "user_7/1683100231384.jpeg",
+            "statusId": 3,
+            "sourceId": 1,
+            "longitude": null,
+            "latitude": null,
+            "villageId": null,
+            "startDate": null,
+            "endDate": null,
+            "createdAt": "2023-05-03T05:50:54.000Z"
+        }
+    ]
+}
+```
