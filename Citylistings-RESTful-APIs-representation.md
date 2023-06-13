@@ -157,9 +157,8 @@ For example, we are updating the title, place, and description here.
     "endDate": "2015-04-01T08:30:45.000"
 }
 ```
-***Response payload***:When we update a listing, we receive the below status.
+***Response payload***:When we successfully update a listing, we receive the below status.
 ```  
-For example: 
 {
     "status": "success",
 }
@@ -172,9 +171,8 @@ For example:
 2. *`Method`*
     DELETE
 
-***Response payload***:When we delete a listing, we receive the below status.
+***Response payload***:When we successfully delete a listing, we receive the below status.
 ```  
-For example: 
 {
     "status": "success",
 }
