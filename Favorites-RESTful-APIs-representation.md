@@ -95,7 +95,7 @@ For example: users/4/favorites/listings
 }
 ```
 
-## Delete a particular listing of a city.
+## Delete a particular listing from favorites.
  `Response  to the user's delete request.`
 1. *`URL`* 
     /users/:userId/favorites/:favoriteId
