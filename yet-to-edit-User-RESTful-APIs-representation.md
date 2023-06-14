@@ -125,7 +125,7 @@ For example, we are updating the Email-ID and phone number here.
 }
 ```
 
-## Delete a particular listing of a city.
+## Delete a particular user.
  `Response  to the user's delete request.`
 1. *`URL`* 
     /users/:id
@@ -138,3 +138,5 @@ For example, we are updating the Email-ID and phone number here.
     "status": "success",
 }
 ```
+
+
