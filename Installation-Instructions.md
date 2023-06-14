@@ -25,4 +25,7 @@
 
 #### SetUp
 
-> ![Open MySQL Workbench](<img width="1439" alt="MySQLWB_1" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/74eac342-458b-4c62-8397-df30a212ed63">)
+> <img width="1439" alt="MySQLWB_1" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/74eac342-458b-4c62-8397-df30a212ed63">
+> <img width="829" alt="MySQLWB_2" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/7707cb3c-d2eb-4891-9bf9-44f4953f393d">
+> <img width="813" alt="MySQLWB_3" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/623b762d-e170-44ff-b347-e21fcc9094f4">
+> <img width="802" alt="MySQLWB_4" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/8263139c-4296-4a5f-b3c2-971df746f0d9">
