@@ -162,7 +162,7 @@ For example:
 }
 ```
 
-## Post send a verification email. 
+## Post verify email. 
  `Response  to the user's POST request.`
 1. *`URL`* 
     /users/verifyEmail
@@ -175,6 +175,7 @@ For example:
     "userId": 1,
     "language": "de",
     "token": "your token"
+/users/forgotPassword
 }
 ```
 ***Response payload***:.When we post the details, we receive the below status with a message.
@@ -183,5 +184,49 @@ For example:
 {
     "status": "success",
     "Message": "Email verified"
+}
+```
+## Post verify email. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/verifyEmail
+2. *`Method`*
+    POST
+***Request Payload***: We post the userId, the language by default is German, and the generated token.
+```  
+For example: 
+{
+    "userId": 1,
+    "language": "de",
+    "token": "your token"
+/users/forgotPassword
+}
+```
+***Response payload***:.When we post the details, we receive the below status with a message.
+```  
+For example: 
+{
+    "status": "success",
+    "Message": "Email verified"
+}
+```
+## Post forgot password. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/forgotPassword
+2. *`Method`*
+    POST
+***Request Payload***: We post the username.
+```  
+For example: 
+{
+    "username": "your_username"
+}
+```
+***Response payload***:.When we post the details, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
 }
 ```
