@@ -1,4 +1,5 @@
-How to install Node.js via binary archive on Linux?
+How to install Node.js on Linux?
+
 Unzip the binary archive to any directory you wanna install Node. Generally, it is /usr/local/lib/nodejs
  VERSION=v10.15.0
  DISTRO=linux-x64
