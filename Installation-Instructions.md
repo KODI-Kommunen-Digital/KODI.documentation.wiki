@@ -18,4 +18,6 @@
 
 > 1. Open the Database Migration folder on VS Studio code. ([Click here to open a project on Visual Studio Code](https://learn.microsoft.com/en-us/visualstudio/get-started/tutorial-open-project-from-repo?view=vs-2022#open-a-project-locally-from-a-previously-cloned-github-repo))
 > 2. Navigate to the DataMigration folder inside the main folder on the VS code workspace. ([Workspace](https://code.visualstudio.com/docs/editor/workspaces))
-> 3. Right-click on the folder and open terminal at the folder Datamigration
+> 3. Right-click on the folder and open terminal at the folder Datamigration.
+> 4. Run the command `dotnet build`
+> 5. Run the command `dotnet run`
