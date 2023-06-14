@@ -199,7 +199,6 @@ For example:
     "userId": 1,
     "language": "de",
     "token": "your token"
-/users/forgotPassword
 }
 ```
 ***Response payload***:.When we post the details, we receive the below status with a message.
@@ -221,6 +220,30 @@ For example:
 For example: 
 {
     "username": "your_username"
+}
+```
+***Response payload***:.When we post the details, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+}
+```
+## Post Reset password. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/resetPassword
+2. *`Method`*
+    POST
+***Request Payload***: We post the userId, the language by default is German, the generated token, and the password.
+```  
+For example: 
+{
+    "userId": 2,
+    "language": "de",
+    "token": "your_token",
+    "password": "zxcv@0987"
+
 }
 ```
 ***Response payload***:.When we post the details, we receive the below status.
