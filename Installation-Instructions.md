@@ -7,7 +7,7 @@
 > 1. _**[MySQL Community 8.0.30 or higher](https://dev.mysql.com/downloads/mysql/)**_
 > 2. _**[MySQL workbench 8.0.30 or higher](https://dev.mysql.com/downloads/workbench/)**_
 > 3. _**[Dotnet 7.0.202](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)**_
-> 4. _** [Visual Studio Code](https://code.visualstudio.com/)
+> 4. _**[Visual Studio Code](https://code.visualstudio.com/)**_
 
 ***
 #### Cloning GitHub Repository
