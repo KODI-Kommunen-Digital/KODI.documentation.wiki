@@ -34,6 +34,7 @@ For example:
     /users/login
 2. *`Method`*
     POST
+
 ***Request Payload***: When we post the login details, we must send the username and password.
 ```  
 For example: 
@@ -70,6 +71,7 @@ For example:
     /users/register
 2. *`Method`*
     POST
+
 ***Request Payload***: When we post the registration details, we must send the username, email, firstname, lastname, and password. Note that by default, the role would be 3, whose role is content writing. 
 ```  
 For example: 
@@ -303,8 +305,9 @@ For example:
     /users/
 2. *`Method`*
     Get
-```
+
 ***Response payload***:.We fetch all the users.
+
 ```  
 For example: 
 
