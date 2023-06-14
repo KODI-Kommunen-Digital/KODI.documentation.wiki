@@ -253,3 +253,61 @@ For example:
     "status": "success",
 }
 ```
+## Post image upload. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/:userId/imageUpload
+2. *`Method`*
+    POST
+***Request Payload***: We upload the image.
+```  
+For example: /users/1/imageUpload
+{
+    "image": "image.name"
+}
+```
+***Response payload***:.When we post the details, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+    "message": "Image uploaded"
+}
+```
+
+## Post logout. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/:userId/logout
+2. *`Method`*
+    POST
+***Request Payload***: We post the userId, the language by default is German, and the generated token.
+```  
+For example: /users/1/logout
+{
+    "userId": 1,
+    "language": "de",
+    "token": "your_token"
+}
+```
+***Response payload***:.When we post the details, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+}
+```
+## Get all users. 
+ `Response  to the user's Get request.`
+1. *`URL`* 
+    /users/
+2. *`Method`*
+    Get
+```
+***Response payload***:.We fetch all the users.
+```  
+For example: 
+{
+    "status": "success",
+}
+```
