@@ -1,21 +1,21 @@
-How to install Node.js on Linux?
+# DATABASE 
 
-Unzip the binary archive to any directory you wanna install Node. Generally, it is /usr/local/lib/nodejs
- VERSION=v10.15.0
- DISTRO=linux-x64
- sudo mkdir -p /usr/local/lib/nodejs
- sudo tar -xJvf node-$VERSION-$DISTRO.tar.xz -C /usr/local/lib/nodejs 
+### REQUIREMENTS
 
-Set the environment variable ~/.profile, add below to the end
-# Nodejs
-VERSION=v10.15.0
-DISTRO=linux-x64
-export PATH=/usr/local/lib/nodejs/node-$VERSION-$DISTRO/bin:$PATH
+***
+#### Download and install
+> 1. _**[MySQL Community 8.0.30 or higher](https://dev.mysql.com/downloads/mysql/)**_
+> 2. _**[MySQL workbench 8.0.30 or higher](https://dev.mysql.com/downloads/workbench/)**_
+> 3. _**[Dotnet 7.0.202](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)**_
+> 4. _** [Visual Studio Code](https://code.visualstudio.com/)
 
-Test installation using
-$ node -v
+***
+#### Cloning GitHub Repository
+> 1. Find the step-by-step process for how to clone the GitHub repository. ([Link here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository#cloning-a-repository))
+> 2. Follow the same step but with our [Database migration repository](https://github.com/HEIDI-Heimat-Digital/DatabaseMigrations).
 
-$ npm version
+#### Commands
 
-$ npx -v
-
+1. Open the Database Migration folder on VS Studio code. ([Click here to open a project on Visual Studio Code](https://learn.microsoft.com/en-us/visualstudio/get-started/tutorial-open-project-from-repo?view=vs-2022#open-a-project-locally-from-a-previously-cloned-github-repo))
+2. Navigate to the DataMigration folder inside the main folder on the VS code workspace. ([Workspace](https://code.visualstudio.com/docs/editor/workspaces))
+3. Right 
