@@ -64,6 +64,33 @@ For example:
     }
 }
 ```
+## Post all the details for user registration.
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/register
+2. *`Method`*
+    POST
+***Request Payload***: When we post the registration details, we must send the username, email, firstname, lastname, and password. Note that by default, the role would be 3, whose role is content writing. 
+```  
+For example: 
+{
+    "username": "my_username",
+    "role": "3",
+    "email": "myemailaddress_1601@gmail.com",
+    "firstname": "Myfirstname",
+    "lastname": "MyLastname",
+    "password": "laila@123"
+}
+```
+***Response payload***:.When we post details for registration, we receive the below status.
+```  
+For example: 
+{
+    "status": "success",
+    "id": 10
+}
+```
+
 
 ## Patch a particular user's details.
  `Response  to the user's update request.`
