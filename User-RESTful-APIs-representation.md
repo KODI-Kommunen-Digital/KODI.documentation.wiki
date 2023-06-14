@@ -307,6 +307,7 @@ For example:
 ***Response payload***:.We fetch all the users.
 ```  
 For example: 
+
 {
     "status": "success",
 }
