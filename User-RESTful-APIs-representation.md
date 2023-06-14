@@ -139,4 +139,49 @@ For example, we are updating the Email-ID and phone number here.
 }
 ```
 
+## Post send a verification email. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/sendVerificationEmail
+2. *`Method`*
+    POST
+***Request Payload***: We enter the email address.
+```  
+For example: 
+{
+    "email": "youremail@gmail.com",
+    "language": "de"
+}
+```
+***Response payload***:.When we post the details, we receive the below status with a message.
+```  
+For example: 
+{
+    "status": "success",
+    "Message": "Email sent"
+}
+```
 
+## Post send a verification email. 
+ `Response  to the user's POST request.`
+1. *`URL`* 
+    /users/verifyEmail
+2. *`Method`*
+    POST
+***Request Payload***: We post the userId, the language by default is German, and the generated token.
+```  
+For example: 
+{
+    "userId": 1,
+    "language": "de",
+    "token": "your token"
+}
+```
+***Response payload***:.When we post the details, we receive the below status with a message.
+```  
+For example: 
+{
+    "status": "success",
+    "Message": "Email verified"
+}
+```
