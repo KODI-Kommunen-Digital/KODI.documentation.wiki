@@ -123,7 +123,7 @@ For example: /listings/2
 ```
 
 
-## Patch a particular listing of a city.
+## Edit a particular listing of a city.
 1. *`URL`* 
     /cities/:cityId/listings/:listingsId
 2. *`Method`*
