@@ -1,6 +1,6 @@
 ## Get all the listings of a city 
 1. *`URL`* 
-    /listings
+   /cities/:cityId/listings
 2. *`Method`*
     GET
 
@@ -39,11 +39,12 @@ For example:
     ]
 }
 ```
-## create the listings of a city 
+## Create the listings of a city 
 1. *`URL`* 
-    /listings
+    /cities/:cityId/listings
 2. *`Method`*
     POST
+
 ***Request Payload***: When we post a listing, we require the below data.\
 ```  
 For example: 
@@ -81,7 +82,7 @@ For example:
 
 ## Get a particular listing of a city.
 1. *`URL`* 
-    /listings/:listingsId
+    /cities/:cityId/listings/:listingsId
 2. *`Method`*
     GET
 
@@ -124,7 +125,7 @@ For example: /listings/2
 
 ## Patch a particular listing of a city.
 1. *`URL`* 
-    /listings/:listingsId
+    /cities/:cityId/listings/:listingsId
 2. *`Method`*
     PATCH
 
@@ -162,7 +163,7 @@ For example, we are updating the title, place, and description here.
 
 ## Delete a particular listing of a city.
 1. *`URL`* 
-    /listings/:listingsId
+    /cities/:cityId/listings/:listingsId
 2. *`Method`*
     DELETE
 
@@ -170,5 +171,50 @@ For example, we are updating the title, place, and description here.
 ```  
 {
     "status": "success",
+}
+```
+
+## Get all the listings 
+ `Response  to the user's GET request.`
+1. *`URL`* 
+    /cities/:cityId/listings
+2. *`Method`*
+    GET
+
+***Response payload***:.When we fetch listings API, we receive the below listings.
+
+ ```  
+For example: 
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 1,
+            "userId": 3,
+            "title": "neu city",
+            "place": null,
+            "description": "neuhhh",
+            "media": null,
+            "categoryId": 1,
+            "subcategoryId": null,
+            "address": "Paderborn, Kreis Paderborn, North Rhine-Westphalia, Germany",
+            "email": null,
+            "phone": null,
+            "website": null,
+            "price": null,
+            "discountPrice": null,
+            "logo": null,
+            "statusId": 1,
+            "sourceId": 1,
+            "longitude": 8.764869778177559,
+            "latitude": 51.71895955,
+            "villageId": null,
+            "startDate": null,
+            "endDate": null,
+            "createdAt": "2023-05-25T05:44:28.000Z",
+            "username": "name",
+            "cityId": 2
+        }
+    ]
 }
 ```
