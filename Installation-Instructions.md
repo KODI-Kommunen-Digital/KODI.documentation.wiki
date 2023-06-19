@@ -41,3 +41,15 @@ Run the below commands
 
 > 1. Run the command `dotnet build`
 > 2. Run the command `dotnet run`
+
+
+# BACKEND 
+
+### REQUIREMENTS
+
+***
+#### Download and install
+> 1. _**[NodeJs version 18.16.0](https://nodejs.org/en/download)**_
+> 2. _**[ExpressJs](https://expressjs.com/en/starter/installing.html)**_
+> 3. _**[Dotnet 7.0.202](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)**_
+> 4. _**[Visual Studio Code](https://code.visualstudio.com/)**_
