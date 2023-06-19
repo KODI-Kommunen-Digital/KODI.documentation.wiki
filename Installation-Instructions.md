@@ -62,6 +62,7 @@ Run the below commands
 ***
 #### Download and install
 > 1. _**[NodeJs version 18.16.0](https://nodejs.org/en/download)**_ 
-> 2. _** ReactJS - (it will be installed directly in step three)**_
+> 2. _**[ReactJS](https://www.npmjs.com/package/react) - (it will be installed directly in step three)**_
+> 3. _**[Tailwind CSS] (https://tailwindcss.com/docs/installation)
 > 3. Run the command `npm install`
 > 4. Run the command `npm start`
