@@ -1,5 +1,4 @@
 ## Get all the citizen services
- `Response  to the user's message.`
 1. *`URL`* 
     /citizenServices
 2. *`Method`*
