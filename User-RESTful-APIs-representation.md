@@ -1,5 +1,4 @@
 ## Get the user details with the help of userId 
- `Response  to the user's GET request.`
 1. *`URL`* 
     /users/:id
 2. *`Method`*
@@ -29,7 +28,6 @@ For example:
 }
 ```
 ## Post all the log in detail 
- `Response  to the user's POST request.`
 1. *`URL`* 
     /users/login
 2. *`Method`*
@@ -66,7 +64,6 @@ For example:
 }
 ```
 ## Post all the details for user registration.
- `Response  to the user's POST request.`
 1. *`URL`* 
     /users/register
 2. *`Method`*
@@ -94,8 +91,7 @@ For example:
 ```
 
 
-## Patch a particular user's details.
- `Response  to the user's update request.`
+## Edit a particular user's details.
 1. *`URL`* 
     /users/:userId
 2. *`Method`*
@@ -128,7 +124,6 @@ For example, we are updating the Email-ID and phone number here.
 ```
 
 ## Delete a particular user.
- `Response  to the user's delete request.`
 1. *`URL`* 
     /users/:id
 2. *`Method`*
@@ -141,12 +136,12 @@ For example, we are updating the Email-ID and phone number here.
 }
 ```
 
-## Post send a verification email. 
- `Response  to the user's POST request.`
+## Send a verification email. 
 1. *`URL`* 
     /users/sendVerificationEmail
 2. *`Method`*
     POST
+
 ***Request Payload***: We enter the email address.
 ```  
 For example: 
@@ -165,11 +160,11 @@ For example:
 ```
 
 ## Post verify email. 
- `Response  to the user's POST request.`
 1. *`URL`* 
     /users/verifyEmail
 2. *`Method`*
     POST
+
 ***Request Payload***: We post the userId, the language by default is German, and the generated token.
 ```  
 For example: 
@@ -188,35 +183,13 @@ For example:
     "Message": "Email verified"
 }
 ```
-## Post verify email. 
- `Response  to the user's POST request.`
-1. *`URL`* 
-    /users/verifyEmail
-2. *`Method`*
-    POST
-***Request Payload***: We post the userId, the language by default is German, and the generated token.
-```  
-For example: 
-{
-    "userId": 1,
-    "language": "de",
-    "token": "your token"
-}
-```
-***Response payload***:.When we post the details, we receive the below status with a message.
-```  
-For example: 
-{
-    "status": "success",
-    "Message": "Email verified"
-}
-```
-## Post forgot password. 
- `Response  to the user's POST request.`
+
+## Forgot password. 
 1. *`URL`* 
     /users/forgotPassword
 2. *`Method`*
     POST
+
 ***Request Payload***: We post the username.
 ```  
 For example: 
@@ -231,12 +204,12 @@ For example:
     "status": "success",
 }
 ```
-## Post Reset password. 
- `Response  to the user's POST request.`
+## Reset password. 
 1. *`URL`* 
     /users/resetPassword
 2. *`Method`*
     POST
+
 ***Request Payload***: We post the userId, the language by default is German, the generated token, and the password.
 ```  
 For example: 
@@ -255,12 +228,13 @@ For example:
     "status": "success",
 }
 ```
-## Post image upload. 
+## Image upload. 
  `Response  to the user's POST request.`
 1. *`URL`* 
     /users/:userId/imageUpload
 2. *`Method`*
     POST
+
 ***Request Payload***: We upload the image.
 ```  
 For example: /users/1/imageUpload
@@ -277,12 +251,12 @@ For example:
 }
 ```
 
-## Post logout. 
- `Response  to the user's POST request.`
+## logout. 
 1. *`URL`* 
     /users/:userId/logout
 2. *`Method`*
     POST
+
 ***Request Payload***: We post the userId, the language by default is German, and the generated token.
 ```  
 For example: /users/1/logout
@@ -300,7 +274,6 @@ For example:
 }
 ```
 ## Get all users. 
- `Response  to the user's Get request.`
 1. *`URL`* 
     /users/
 2. *`Method`*
