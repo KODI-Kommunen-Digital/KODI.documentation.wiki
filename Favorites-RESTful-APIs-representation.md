@@ -1,5 +1,4 @@
 ## Get all the favorite listings Ids of a particular user 
- `Response  to the user's GET request.`
 1. *`URL`* 
     /users/:userId/favorites
 2. *`Method`*
@@ -28,7 +27,6 @@ For example:
 }
 ```
 ## Post a listing into favorites 
- `Response  to the user's POST request.`
 1. *`URL`* 
     /users/:userId/favorite
 2. *`Method`*
@@ -40,6 +38,7 @@ For example:
     "cityId": 1,
     "listingId": 2
 }
+
 ```
 ***Response payload***:.We receive the below status when we post a listing to the favorites table.
 ```  
@@ -52,7 +51,6 @@ For example:
 
 
 ## Get a particular listing of a city.
- `Response  to the user's GET request.`
 1. *`URL`* 
     /users/:userId/favorites/listings
 2. *`Method`*
@@ -96,7 +94,6 @@ For example: users/4/favorites/listings
 ```
 
 ## Delete a particular listing from favorites.
- `Response  to the user's delete request.`
 1. *`URL`* 
     /users/:userId/favorites/:favoriteId
 2. *`Method`*
