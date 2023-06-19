@@ -1,4 +1,4 @@
- `Get all the cities list`
+## Get all the cities list
 1. *`URL`* 
     /cities
 2. *`Method`*
