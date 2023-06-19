@@ -1,6 +1,5 @@
 ## List all categories
 
- `To fetch categories`
 1. *`URL`* 
     /categories
 2. *`Method`*
@@ -26,7 +25,6 @@
       ```
 
 ## List all subcategories
- `To fetch the list of all categories .`
 1. *`URL`* 
     /categories/:categoryId/subcategories
 2. *`Method`*
