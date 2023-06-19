@@ -50,6 +50,18 @@ Run the below commands
 ***
 #### Download and install
 > 1. _**[NodeJs version 18.16.0](https://nodejs.org/en/download)**_
-> 2. _**[ExpressJs](https://expressjs.com/en/starter/installing.html)**_
-> 3. _**[Dotnet 7.0.202](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)**_
-> 4. _**[Visual Studio Code](https://code.visualstudio.com/)**_
+> 2. _**[ExpressJs](https://expressjs.com/en/starter/installing.html)**_(Note: Step 3: The installation of package.json will include express.js, making it possible to install with just one command.)
+> 3. Run the command `npm install`
+> 4. Run the command `npm start`
+
+
+# FRONTEND 
+
+### REQUIREMENTS
+
+***
+#### Download and install
+> 1. _**[NodeJs version 18.16.0](https://nodejs.org/en/download)**_ 
+> 2. _** ReactJS - (it will be installed directly in step three)**_
+> 3. Run the command `npm install`
+> 4. Run the command `npm start`
