@@ -31,6 +31,7 @@ For example:
     /users/:userId/favorite
 2. *`Method`*
     POST
+
 ***Request Payload***: When we post a listing to the favorites table, we require the below data.
 ```  
 For example: 
