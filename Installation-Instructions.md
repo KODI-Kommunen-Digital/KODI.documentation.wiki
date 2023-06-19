@@ -35,3 +35,9 @@
 > <img width="1434" alt="Step 11 Click apply" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/4ce55f49-c774-4bb7-ab18-681343346de9">
 > <img width="1438" alt="Step7 create schemas" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/15f6c343-d6f1-4939-a302-8401525de4a8">
 > <img width="1433" alt="Step 8 Heidi core and City" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/22890f35-63c5-4da6-8fa0-2105d55de309">
+
+Run the below commands 
+#### Commands
+
+> 1. Run the command `dotnet build`
+> 2. Run the command `dotnet run`
