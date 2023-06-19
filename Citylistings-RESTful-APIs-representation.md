@@ -1,5 +1,4 @@
 ## Get all the listings of a city 
- `Response  to the user's GET request.`
 1. *`URL`* 
     /listings
 2. *`Method`*
@@ -40,8 +39,7 @@ For example:
     ]
 }
 ```
-## Post all the listings of a city 
- `Response  to the user's POST request.`
+## create the listings of a city 
 1. *`URL`* 
     /listings
 2. *`Method`*
@@ -82,7 +80,6 @@ For example:
 
 
 ## Get a particular listing of a city.
- `Response  to the user's GET request.`
 1. *`URL`* 
     /listings/:listingsId
 2. *`Method`*
@@ -126,7 +123,6 @@ For example: /listings/2
 
 
 ## Patch a particular listing of a city.
- `Response  to the user's update request.`
 1. *`URL`* 
     /listings/:listingsId
 2. *`Method`*
@@ -165,7 +161,6 @@ For example, we are updating the title, place, and description here.
 ```
 
 ## Delete a particular listing of a city.
- `Response  to the user's delete request.`
 1. *`URL`* 
     /listings/:listingsId
 2. *`Method`*
