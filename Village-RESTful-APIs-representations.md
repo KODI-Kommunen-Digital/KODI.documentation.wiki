@@ -1,5 +1,4 @@
 ## Get all the status
- `Response  to the user's GET request.`
 1. *`URL`* 
     /cities/:cityId/villages
 2. *`Method`*
