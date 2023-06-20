@@ -189,7 +189,7 @@ For example, we are updating the title, place, and description here.
 3. *`PARAMS`* 
     cityId, categoryId, subcategoryId, statusId, translate
 
-    * cityId: pagination default value is 1, and it should be greater than 0, 
+    * cityId: With the help of Id, we can get to know which city a listing belongs to 
     * categoryId: With the help of Id, we can get to know which category a listing belongs to. 
     * subcategoryId: With the help of Id, we can get to know which subcategory a listing belongs to. 
     * statusId: When a listing is created, the status is given. Active, pending, and inactive.  
