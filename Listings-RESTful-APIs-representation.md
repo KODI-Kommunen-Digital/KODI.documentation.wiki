@@ -4,7 +4,12 @@
 2. *`Method`*
     GET
 3. *`PARAMS`* 
-    cityId, categoryId, subcategoryId, statusId, translate
+    pageNo: pagination default value is 1, and it should be greater than 0, 
+    pageSize: It is the number of listings you want to see in a one-page default value is 9, and it should be greater than 0 and less than 20, 
+    statusId: When a listing is created, the status is given. Active, pending, and inactive.  
+    categoryId: With the help of Id, we can get to know which category a listing belongs to. 
+    userId: To know who is the user 
+    translate: Language
 
 ***Response payload***:.When we fetch City listings API, we receive the below listings.
 
@@ -181,6 +186,14 @@ For example, we are updating the title, place, and description here.
     /listings
 2. *`Method`*
     GET
+3. *`PARAMS`* 
+    cityId, categoryId, subcategoryId, statusId, translate
+
+    cityId: pagination default value is 1, and it should be greater than 0, 
+    categoryId: With the help of Id, we can get to know which category a listing belongs to. 
+    subcategoryId: With the help of Id, we can get to know which subcategory a listing belongs to. 
+    statusId: When a listing is created, the status is given. Active, pending, and inactive.  
+    translate: Language
 
 ***Response payload***:.When we fetch listings API, we receive the below listings.
 
