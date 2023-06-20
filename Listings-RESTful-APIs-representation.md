@@ -3,6 +3,8 @@
    /cities/:cityId/listings
 2. *`Method`*
     GET
+3. *`PARAMS`* 
+    cityId, categoryId, subcategoryId, statusId, translate
 
 ***Response payload***:.When we fetch City listings API, we receive the below listings.
 
