@@ -26,9 +26,9 @@ For example:
     ]
 }
 ```
-## Post a listing into favorites 
+## add a listing into favorites 
 1. *`URL`* 
-    /users/:userId/favorite
+    /users/:userId/favorites
 2. *`Method`*
     POST
 
