@@ -3,6 +3,8 @@
     /citizenServices
 2. *`Method`*
     GET
+3. *`PARAMS`*
+     cityId
 
 ***Response payload***:.Citizen Services are going digital, making it easy to book appointments and apply for driver's licenses from anywhere and anytime. When we fetch citizenServices API, we receive citizenServicesId, cityId, title, image, and link.
 
