@@ -175,7 +175,6 @@ For example, we are updating the title, place, and description here.
 ```
 
 ## Get all the listings 
- `Response  to the user's GET request.`
 1. *`URL`* 
     /listings
 2. *`Method`*
