@@ -67,7 +67,7 @@ Run the below commands
 > 3. Run the command `npm install`
 > 4. Run the command `npm start`
 
-# FRONTEND 
+# FLUTTER 
 
 ### REQUIREMENTS
 
