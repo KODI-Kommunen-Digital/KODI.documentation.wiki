@@ -9,3 +9,7 @@
 
 # Login
 > <img width="538" alt="Screenshot 2023-06-20 at 1 38 55 PM" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/64e9d104-3b19-4195-b15e-75f27c44a35e">
+
+# Registration
+> <img width="1099" alt="Screenshot 2023-06-20 at 1 59 38 PM" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/bb77b62b-cdb5-4125-863b-dec7549db510">
+
