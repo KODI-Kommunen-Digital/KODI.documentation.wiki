@@ -31,6 +31,7 @@
 > <img width="802" alt="MySQLWB_4" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/8263139c-4296-4a5f-b3c2-971df746f0d9">
 > <img width="797" alt="MySQLWB_5" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/e6b016ae-e3d9-4b8d-96b7-a53bd5371732">
 > <img width="1434" alt="Step6" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/c24ed9f0-20c3-4ad1-90e3-f0b75dbf9560">
+> <img width="1431" alt="Add dev user " src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/9435ea11-ab6a-405a-bec9-1e52649507d0">
 > <img width="1434" alt="Step 9 Users and Privileges " src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/44bfb7f7-e24f-4421-bf54-b3c2bdecbc4a">
 > <img width="1434" alt="Step 11 Click apply" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/4ce55f49-c774-4bb7-ab18-681343346de9">
 > <img width="1438" alt="Step7 create schemas" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/15f6c343-d6f1-4939-a302-8401525de4a8">
