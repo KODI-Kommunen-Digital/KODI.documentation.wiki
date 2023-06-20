@@ -66,3 +66,14 @@ Run the below commands
 > 3. _**[Tailwind CSS](https://tailwindcss.com/docs/installation)**_
 > 3. Run the command `npm install`
 > 4. Run the command `npm start`
+
+# FRONTEND 
+
+### REQUIREMENTS
+
+***
+#### Download and install
+> 1. _**[JAVA SDK version 20.0.1](https://www.oracle.com/java/technologies/downloads/)_**
+> 1. _**[Android studio version 2022.2.1](https://developer.android.com/studio?gclid=CjwKCAjw-b-kBhB-EiwA4fvKrCbj1uzbg0HgqFNJLF9RZs3KIohs-iwuQzPDK8zu3xu1VL7m2TRL8xoCl9gQAvD_BwE&gclsrc=aw.ds)**_ 
+> 2. _**[Flutter version 3.7](https://docs.flutter.dev/get-started/install)**_ (We are updating the current version to the latest version)
+> 3. Run the command 'flutter pub run build_runner build --delete-conflicting-outputs'
