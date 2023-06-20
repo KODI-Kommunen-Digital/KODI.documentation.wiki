@@ -32,8 +32,7 @@
 > <img width="797" alt="MySQLWB_5" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/e6b016ae-e3d9-4b8d-96b7-a53bd5371732">
 > <img width="1434" alt="Step6" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/c24ed9f0-20c3-4ad1-90e3-f0b75dbf9560">
 > <img width="1431" alt="Add dev user " src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/9435ea11-ab6a-405a-bec9-1e52649507d0">
-> <img width="1434" alt="Step 9 Users and Privileges " src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/44bfb7f7-e24f-4421-bf54-b3c2bdecbc4a">
-> <img width="1434" alt="Step 11 Click apply" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/4ce55f49-c774-4bb7-ab18-681343346de9">
+> <img width="1437" alt="Screenshot 2023-06-20 at 9 29 51 AM" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/563a5332-37d5-4dab-9800-9a45a3cd8bc4">
 > <img width="1438" alt="Step7 create schemas" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/15f6c343-d6f1-4939-a302-8401525de4a8">
 > <img width="1433" alt="Step 8 Heidi core and City" src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/22890f35-63c5-4da6-8fa0-2105d55de309">
 
