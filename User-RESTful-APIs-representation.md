@@ -27,7 +27,7 @@ For example:
     }
 }
 ```
-## Post all the log in detail 
+## Log in 
 1. *`URL`* 
     /users/login
 2. *`Method`*
@@ -63,7 +63,7 @@ For example:
     }
 }
 ```
-## Post all the details for user registration.
+## Create a user registration.
 1. *`URL`* 
     /users/register
 2. *`Method`*
@@ -159,7 +159,7 @@ For example:
 }
 ```
 
-## Post verify email. 
+## Verify email. 
 1. *`URL`* 
     /users/verifyEmail
 2. *`Method`*
