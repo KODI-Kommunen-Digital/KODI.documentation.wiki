@@ -3,6 +3,8 @@
     /users/:id
 2. *`Method`*
     GET
+3. *PARAMS*
+    
 
 ***Response payload***:.When we fetch City listings API, we receive the below listings.
 
@@ -263,7 +265,7 @@ For example: /users/1/logout
 {
     "userId": 1,
     "language": "de",
-    "token": "your_token"
+    "refresh_token": "your_refresh_token"
 }
 ```
 ***Response payload***:.When we post the details, we receive the below status.
