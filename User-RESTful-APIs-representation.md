@@ -96,6 +96,11 @@ For example:
     /users/:userId
 2. *`Method`*
     PATCH
+3. *`PARAMS`*
+    categoryId, subcategoryId, statusId
+* * * categoryId: With the help of Id, we can get to know which category a listing belongs to.
+* * * subcategoryId: With the help of Id, we can get to know which subcategory a listing belongs to.
+* * * statusId: When a listing is created, the status is given. Active, pending, and inactive.
 
 ***Request Payload***: We make the required changes when we want to update a listing.
 ```  
@@ -128,6 +133,9 @@ For example, we are updating the Email-ID and phone number here.
     /users/:id
 2. *`Method`*
     DELETE
+3. *`PARAMS`*
+    userId
+* * * userId: To know who is the user 
 
 ***Response payload***:When we successfully delete a user, we receive the below status.
 ```  
@@ -278,6 +286,9 @@ For example:
     /users/
 2. *`Method`*
     Get
+3. *`PARAMS`*
+   ids
+* * * ids: list of userIds separated by commas, for example : {1,2}
 
 ***Response payload***:.We fetch all the users.
 
@@ -286,5 +297,25 @@ For example:
 
 {
     "status": "success",
+            [
+                "id": 2,
+                "username": "ToCr",
+                "socialMedia"="{}",
+                "email":"tom.cruise@gmail.com",
+                "website":null,
+                "image":null,
+                "firstname":"Tom",
+                "lastname":"Cruise",
+            ],
+            [
+                "id": 1,
+                "username": "UsOne,
+                "socialMedia":"{}",
+                "email":"userone@gmail.com",
+                "website": null,
+                "image": null,
+                "firstname": "user",
+                "lastname": "one",
+            ]
 }
 ```
