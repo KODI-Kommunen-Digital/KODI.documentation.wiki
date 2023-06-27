@@ -5,9 +5,9 @@
     GET
 3. *PARAMS*
     userId, cityUser, cityId
-* userId: To know who is the user
-* cityUser: Boolean, If the user is a city user or not?
-* cityId: With the help of Id, we can get to know which city a user belongs to
+* * userId: To know who is the user
+* * cityUser: Boolean, If the user is a city user or not?
+* * cityId: With the help of Id, we can get to know which city a user belongs to
 
 ***Response payload***:.When we fetch City listings API, we receive the below listings.
 
@@ -98,9 +98,9 @@ For example:
     PATCH
 3. *`PARAMS`*
     categoryId, subcategoryId, statusId
-* * * categoryId: With the help of Id, we can get to know which category a listing belongs to.
-* * * subcategoryId: With the help of Id, we can get to know which subcategory a listing belongs to.
-* * * statusId: When a listing is created, the status is given. Active, pending, and inactive.
+* * categoryId: With the help of Id, we can get to know which category a listing belongs to.
+* * subcategoryId: With the help of Id, we can get to know which subcategory a listing belongs to.
+* * statusId: When a listing is created, the status is given. Active, pending, and inactive.
 
 ***Request Payload***: We make the required changes when we want to update a listing.
 ```  
@@ -135,7 +135,7 @@ For example, we are updating the Email-ID and phone number here.
     DELETE
 3. *`PARAMS`*
     userId
-* * * userId: To know who is the user 
+* * userId: To know who is the user 
 
 ***Response payload***:When we successfully delete a user, we receive the below status.
 ```  
@@ -288,7 +288,7 @@ For example:
     Get
 3. *`PARAMS`*
    ids
-* * * ids: list of userIds separated by commas, for example : {1,2}
+* * ids: list of userIds separated by commas, for example : {1,2}
 
 ***Response payload***:.We fetch all the users.
 
