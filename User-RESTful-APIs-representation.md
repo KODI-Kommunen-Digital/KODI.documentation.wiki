@@ -18,13 +18,8 @@ For example:
         "firstname": "Tom",
         "lastname": "Cruise",
         "email": "tom.cruise@gmail.com",
-        "phoneNumber": null,
         "image": null,
-        "description": null,
         "website": null,
-        "roleId": 1,
-        "password": "Password",
-        "emailVerified": 1,
         "socialMedia": "{}"
     }
 }
