@@ -5,6 +5,7 @@
     GET
 3. *PARAMS*
     userId, cityUser, cityId
+
 ** userId: To know who is the user
 * * cityUser: Boolean, If the user is a city user or not?
 * * cityId: With the help of Id, we can get to know which city a user belongs to
