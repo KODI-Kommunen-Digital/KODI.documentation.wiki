@@ -4,7 +4,7 @@
 2. *`Method`*
     GET
 3. *PARAMS*
-    
+    userId, cityUser, cityId
 
 ***Response payload***:.When we fetch City listings API, we receive the below listings.
 
