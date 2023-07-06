@@ -51,6 +51,7 @@ For example:
     /cities/:cityId/listings
 2. *`Method`*
     POST
+3. *`Authenticated`*
 
 ***Request Payload***: When we post a listing, we require the below data.\
 ```  
@@ -135,6 +136,7 @@ For example: /listings/2
     /cities/:cityId/listings/:listingsId
 2. *`Method`*
     PATCH
+3. *`Authenticated`*
 
 ***Request Payload***: We make the required changes when we want to update a listing.
 ```  
@@ -173,6 +175,7 @@ For example, we are updating the title, place, and description here.
     /cities/:cityId/listings/:listingsId
 2. *`Method`*
     DELETE
+3. *`Authenticated`*
 
 ***Response payload***:When we successfully delete a listing, we receive the below status.
 ```  
