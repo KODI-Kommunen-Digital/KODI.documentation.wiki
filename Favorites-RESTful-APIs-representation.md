@@ -3,6 +3,7 @@
     /users/:userId/favorites
 2. *`Method`*
     GET
+3. *`Authenticated`*
 
 ***Response payload***:.When we fetch the favorites listings Ids of a user, we receive the below listings.
 
@@ -31,6 +32,7 @@ For example:
     /users/:userId/favorites
 2. *`Method`*
     POST
+3. *`Authenticated`*
 
 ***Request Payload***: When we post a listing to the favorites table, we require the below data.
 ```  
@@ -56,6 +58,7 @@ For example:
     /users/:userId/favorites/listings
 2. *`Method`*
     GET
+3. *`Authenticated`*
 
 ***Response payload***:.When we fetch a particular listing, we need to fetch by Id.
 
@@ -99,6 +102,7 @@ For example: users/4/favorites/listings
     /users/:userId/favorites/:favoriteId
 2. *`Method`*
     DELETE
+3. *`Authenticated`*
 
 ***Response payload***:When we successfully delete a listing, we receive the below status.
 ``` 
