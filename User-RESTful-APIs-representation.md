@@ -99,6 +99,7 @@ For example:
     PATCH
 3. *`PARAMS`*
     categoryId, subcategoryId, statusId
+4. *`Authenticated`*
 
   * categoryId: With the help of Id, we can get to know which category a listing belongs to.
   * subcategoryId: With the help of Id, we can get to know which subcategory a listing belongs to.
@@ -137,6 +138,7 @@ For example, we are updating the Email-ID and phone number here.
     DELETE
 3. *`PARAMS`*
     userId
+4. *`Authenticated`*
 
   * userId: To know who is the user 
 
@@ -245,6 +247,7 @@ For example:
     /users/:userId/imageUpload
 2. *`Method`*
     POST
+3. *`Authenticated`*
 
 ***Request Payload***: We upload the image.
 ```  
@@ -267,6 +270,7 @@ For example:
     /users/:userId/logout
 2. *`Method`*
     POST
+3. *`Authenticated`*
 
 ***Request Payload***: We post the userId, the language by default is German, and the generated token.
 ```  
@@ -291,6 +295,7 @@ For example:
     Get
 3. *`PARAMS`*
    ids
+4. *`Authenticated`*
 
   * ids: list of userIds separated by commas, for example : {1,2}
 
