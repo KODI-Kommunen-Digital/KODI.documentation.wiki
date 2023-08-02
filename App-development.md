@@ -1,6 +1,6 @@
 
 # Homepage
-> ![homepage](https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/33da0f45-24f6-4392-98a1-6543c331df71){:height="100px" width="100px"}
+> ![homepage](https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/33da0f45-24f6-4392-98a1-6543c331df71){:height="50px" width="30x"}
 # Login
 > ![login_app](https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/473518bb-8caa-44d5-929d-4b3b7f0df146)
 
