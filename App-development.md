@@ -19,6 +19,9 @@
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/8d2f2e5e-1611-48b1-a8d3-ff213d0511b4" alt="Listings 1" width="40%" height="60%">
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/cbdfde15-9c8d-4f70-b2f6-910d78035cb1" alt="Listing 2" width="40%" height="60%">
 
+# View Listings
+
+> <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/0d6ebeaf-e9d8-4b2e-ad65-6aa662a353ab" alt="Listing View" width="40%" height="60%">
 
 
 # Favorites
