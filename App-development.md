@@ -15,7 +15,6 @@
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/8c195843-aabe-45c1-a6e8-a9a902d7898d" alt="Services" width="40%" height="60%">
 
 # Upload new listings
-![listing 2](https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/cbdfde15-9c8d-4f70-b2f6-910d78035cb1)
 
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/8d2f2e5e-1611-48b1-a8d3-ff213d0511b4" alt="Listings 1" width="40%" height="60%">
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/cbdfde15-9c8d-4f70-b2f6-910d78035cb1" alt="Listing 2" width="40%" height="60%">
