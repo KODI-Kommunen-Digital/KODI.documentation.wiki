@@ -1,3 +1,5 @@
+KODI- Kommunen Digital app has various features. Login and register to get access to the services. We have a homepage, services, wishlist and account.
+
 
 # Homepage
 
