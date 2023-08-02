@@ -1,9 +1,9 @@
 KODI- Kommunen Digital app has various features. Login and register to get access to the services. We have a homepage, services, wishlist and account.
-
+Users can select the city from the dropdown and see all the information about that city (e.g., recent listing). There is a list of categories the users can experience, e.g., News, Events, Sales, etc., inside the Popular location, the user can see the lists of that location. The user also has the option to choose a favorite listing, and he can see all his listings inside the wishlist screen. 
+A list of customer services (e,g, digital administration, events, societies, company, official announcements) is offered. Users can also create a new listing. use various categories etc.
 
 # Homepage
 
-Users can select the city from the dropdown and see all the information about that city (e.g., recent listing). There is a list of categories the users can experience, e.g., News, Events, Sales, etc., inside the Popular location, the user can see the lists of that location. The user also has the option to choose a favorite listing, and he can see all his listings inside the wishlist screen 
 
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/33da0f45-24f6-4392-98a1-6543c331df71" alt="homepage" width="40%" height="60%">
 
@@ -17,8 +17,6 @@ Users can select the city from the dropdown and see all the information about th
 
 
 # Services
-
-A list of customer services (e,g, digital administration, events, societies, company, official announcements) is offered. Users can also create a new listing. use various categories etc.
 
 > <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/8c195843-aabe-45c1-a6e8-a9a902d7898d" alt="Services" width="40%" height="60%">
 
