@@ -1,6 +1,7 @@
 
 # Homepage
-> <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/33da0f45-24f6-4392-98a1-6543c331df71" alt="homepage" height="500px" width="350px">
+> <img src="https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/33da0f45-24f6-4392-98a1-6543c331df71" alt="homepage" width="100%">
+
 
 # Login
 > ![login_app](https://github.com/HEIDI-Heimat-Digital/documentation/assets/130048463/473518bb-8caa-44d5-929d-4b3b7f0df146)
